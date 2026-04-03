@@ -1,0 +1,5 @@
+{
+  "name": "JC ATS- Hệ thống Quản lý Tuyển dụng",
+  "description": "Ứng dụng quản lý quy trình tuyển dụng tích hợp quét CV bằng AI, bảng Kanban và báo cáo thống kê.",
+  "requestFramePermissions": []
+}
